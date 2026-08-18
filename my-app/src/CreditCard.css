@@ -1,0 +1,151 @@
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.credit-card {
+  width: 420px;
+  height: 250px;
+  border-radius: 18px;
+  padding: 25px;
+  position: relative;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* FRONT */
+
+.front-card {
+  background: linear-gradient(
+    135deg,
+    #302060,
+    #6b3fa0
+  );
+  color: white;
+}
+
+.card-title {
+  text-align: right;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.chip {
+  width: 48px;
+  height: 36px;
+  background: #d5b45b;
+  border-radius: 7px;
+  margin-top: 25px;
+}
+
+.card-number {
+  margin-top: 25px;
+  font-size: 24px;
+  letter-spacing: 3px;
+  font-family: monospace;
+}
+
+.card-bottom {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  right: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-bottom span {
+  display: block;
+  font-size: 10px;
+  opacity: 0.8;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.card-bottom strong {
+  font-size: 15px;
+  text-transform: uppercase;
+}
+
+/* BACK */
+
+.back-card {
+  background: linear-gradient(
+    135deg,
+    #282828,
+    #111111
+  );
+  color: white;
+}
+
+.magnetic-strip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 35px;
+  height: 48px;
+  background: #050505;
+}
+
+.signature-area {
+  margin-top: 80px;
+  position: relative;
+}
+
+.signature-area span {
+  font-size: 9px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.signature {
+  height: 35px;
+  background: #eeeeee;
+  color: #222;
+  width: 280px;
+  padding: 8px;
+  font-size: 13px;
+}
+
+.cvc-box {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 55px;
+  height: 35px;
+  background: white;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.back-text {
+  font-size: 9px;
+  width: 280px;
+  margin-top: 15px;
+  line-height: 1.4;
+}
+
+.back-logo {
+  position: absolute;
+  right: 25px;
+  bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+@media (max-width: 500px) {
+  .credit-card {
+    width: 350px;
+    height: 210px;
+    padding: 20px;
+  }
+
+  .card-number {
+    font-size: 19px;
+  }
+}
